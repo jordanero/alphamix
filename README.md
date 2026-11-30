@@ -1,6 +1,10 @@
 # Per-allele disease and complex trait effect size variance and SNP function are predominantly West African MAF-dependent in European populations
 
-The analyses were run on the All of Us Researcher Workbench and the Harvard Medical School O2 cluster. For the desktop fit example and the code behind the revised manuscript figures, see the [revision instructions](README-revision.md). The original workflow is described below.
+This directory contains scripts and notebooks used to perform the analyses described in "Per-allele disease and complex trait effect size variance and SNP function are predominantly West African MAF-dependent in European populations".
+
+The analyses performed were split across the All of Us Researcher Workbench and an academic high performance computing cluster. To make this directory easy to parse, I've removed lots of code which didn't produce a result included in the final manuscript. It's possible that some code was left out in this process, so please submit an issue in this repository or email Jordan Rossen (jordanerossen@gmail.com) for questions regarding reproducibility or code usage.
+
+See the [revision instructions](README-revision.md) for a fitting example, software requirements, and code for the revision analyses.
 
 The project code is licensed under [GPL-3.0-only](LICENSE). The modified LDSC code retains its [upstream license](hpc/ldsc/LICENSE).
 
