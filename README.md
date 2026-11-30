@@ -64,8 +64,18 @@ Each jupyter notebook in ``all_of_us`` is described below with references to fil
     ├── ldsc_utils.py
     ├── run_ldsc_2/
     ├── run_QC_YRI1000G.sh
-    └── simulations_2/
+    ├── simulations_2/
+    ├── make_eas_trait_list.sh
+    ├── make_trait_list_for_population.py
+    └── reviews/
+        └── nature_communications/
+            ├── african_subgroups/
+            ├── eas/
+            ├── eur_nh2_matched/
+            └── infinitesimal_effects/
 ```
+
+``scripts/reviews/nature_communications`` contains scripts for analyses added during revision.
 
 In ``hpc``, the bulk of the work is done in ``scripts``, not ``analyses`` (unlike in ``all_of_us``). ``hpc`` also contains ``ldsc`` which is a modified copy of the linkage-disequilbrium score regression (ldsc) software package used in this project.
 
