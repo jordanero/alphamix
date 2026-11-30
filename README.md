@@ -1,8 +1,8 @@
-# Per-allele disease and complex trait effect sizes are predominantly African MAF-dependent in European populations
+# Per-allele disease and complex trait effect size variance and SNP function are predominantly West African MAF-dependent in European populations
 
-This directory contains scripts and notebooks used to perform the analyses described in "Per-allele disease and complex trait effect sizes are predominantly African MAF-dependent in European populations". 
+The analyses were run on the All of Us Researcher Workbench and the Harvard Medical School O2 cluster. For the desktop fit example and the code behind the revised manuscript figures, see the [revision instructions](README-revision.md). The original workflow is described below.
 
-The analyses performed were split across the All of Us Researcher Workbench and an academic high performance computing cluster. To make this directory easy to parse, I've removed lots of code which didn't produce a result included in the final manuscript. It's possible that some code was left out in this process, so please submit an issue in this repository or email Jordan Rossen (jordanerossen@gmail.com) for questions regarding reproducibility or code usage.
+The project code is licensed under [GPL-3.0-only](LICENSE). The modified LDSC code retains its [upstream license](hpc/ldsc/LICENSE).
 
 The file structure of this directory is set up accordingly:
 
@@ -32,7 +32,8 @@ The file structure of this directory is set up accordingly:
 │   ├── 01_parse_vat.ipynb
 │   ├── 02_make_plinks.ipynb
 │   ├── 03_get_unadmixed_allele_frequencies.ipynb
-│   └── 04_analyze_nonsynonymous_variation.ipynb
+│   ├── 04_analyze_nonsynonymous_variation.ipynb
+│   └── 05_revisions.ipynb
 └── scripts
     └── get_unadmixed_allele_frequencies.py
 ```
@@ -45,6 +46,8 @@ Each jupyter notebook in ``all_of_us`` is described below with references to fil
 3. ``03_get_unadmixed_allele_frequencies.ipynb`` - Estimates unadmixed African allele frequencies by restricting allele frequency calculation to African ancestry individuals with two African haplotypes locally using dsub. Inputs are RFMix2 local ancestry calls (we use local ancestry calls from Mandla and Shi et al. 2025 medRxiv), and plink and MAF files from ``02_make_plinks.ipynb``. The dsub call in this notebook runs ``get_unadmixed_allele_frequencies.py`` from ``scripts``. This notebook modifies the merged maf parquet file from ``02_make_plinks.ipynb``
 
 4. ``04_analyze_nonsynonymous_variation.ipynb`` - Performs analyses to create data plotted in manuscript figures. Headers detail which figure each data corresponds to in v1 of preprint. Inputs are the maf file from ``02_make_plinks.ipynb`` and non-synonymous annotations from ``01_parse_vat.ipynb``.
+
+5. [`05_revisions.ipynb`](all_of_us/notebooks/05_revisions.ipynb) generates the confusion matrices and coding-SNP analyses for Supplementary Figures 4 and 11–12.
 
 ## High-performance computing cluster analyses
 ``hpc`` contains python code and jupyter notebooks which was run on the Havard Medical School O2 HPC cluster. These analyses focus on real and simulated GWAS data and correspond to figures 3-6 of the preprint. ``hpc`` looks like this:

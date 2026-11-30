@@ -27,10 +27,8 @@ sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid/get_alpha_from
 sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2/run_ldsc.sh
 sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2/get_alpha_from_grid_w_unconstrained.sh
 
-# YRI maf bins
-sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid_yri/compute_ldscores.sh
-sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid_yri/run_ldsc.sh
-sbatch ${BASE_DIR}/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid_yri/get_alpha_from_grid_w_unconstrained.sh
+# For the order of the corrected YRI workflow, see Supplementary Figure 17
+# in README-revision.md.
 
 # MAF grid only
 sbatch ${BASE_DIR}/scripts/run_ldsc_2/maf_grid/run_ldsc.sh

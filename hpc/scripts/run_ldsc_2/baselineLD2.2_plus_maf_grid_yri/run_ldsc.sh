@@ -8,7 +8,6 @@
 #SBATCH --array=1-50
 #SBATCH -o /n/groups/price/jordan/h2xancestry/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid_yri/run_ldsc_%A_%a.out
 #SBATCH -e /n/groups/price/jordan/h2xancestry/scripts/run_ldsc_2/baselineLD2.2_plus_maf_grid_yri/run_ldsc_%A_%a.err
-#SBATCH --dependency=afterok:22362736
 
 
 LDSC_DIR=/n/groups/price/jordan/pkgs/ldsc
